@@ -1,29 +1,8 @@
 {
   "version": 3,
-  "updated": "2026-11-24",
-  "placed": 3,
-  "placements": {
-    "day": "2026-11-24",
-    "counts": {
-      "jellyjuices": 3
-    }
-  },
+  "updated": "2026-11-30",
+  "placed": 0,
+  "placements": null,
   "fresh": [],
-  "tiles": {
-    "E18": {
-      "color": "l1",
-      "by": "jellyjuices",
-      "day": "2026-11-24"
-    },
-    "I18": {
-      "color": "l1",
-      "by": "jellyjuices",
-      "day": "2026-11-24"
-    },
-    "I19": {
-      "color": "l4",
-      "by": "jellyjuices",
-      "day": "2026-11-24"
-    }
-  }
+  "tiles": {}
 }
